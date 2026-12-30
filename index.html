@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Fluxo Auto & Casa — A.S. Almeida</title>
+    <title>Fluxo Auto & Casa — A.S. Almeida</title><link rel="manifest" href="./manifest.json" />
+
     <style>
 /*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
 @layer properties;
@@ -2467,6 +2468,9 @@ i.fa-bolt:before{content:"⚡"} i.fa-gear:before{content:"⚙️"} i.fa-circle-c
             loadData();
             render();
         };
-    </script>
+  if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
+  </script>
 </body>
 </html>
